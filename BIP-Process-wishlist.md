@@ -64,3 +64,6 @@ To address problems such as pinning attacks on Lightning and multiparty protocol
 
 BIP 340 didn't include a "Layer" in its header, presumably because none of the current options applied. Add a new Layer option (Cryptography) for BIPs such as BIP 340, the draft MuSig BIP and other upcoming cryptography BIPs?
 
+==Require a backward compatibility section for all BIPs?==
+
+Require at least a one liner saying "This proposal has no backward compatibility issues"? See: https://github.com/bitcoin/bips/pull/1421#issuecomment-1442718400

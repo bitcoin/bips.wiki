@@ -6,3 +6,6 @@ No comment as to design. However, I think that there is a typo in the Identity s
 "For example, the payment code created represented by (m / 47' / 0' / 0') is part of the account represented by (m / 44' / 0' / 0')."
 I think that the account should not have a hardened final key pair. It should read "(m / 44' / 0' / 0)" instead.
 -- Paul Imthurn, 2018-8-15
+
+I regularly use this feature on Samourai Wallet on Android, Sparrow wallet on Desktop and Stack Wallet on iOS. From a user perspective the feature is very valuable and removes a great deal of friction when making payments between peers and trying to avoid address reuse.
+-- Ape Mithrandir, 2023-04-08

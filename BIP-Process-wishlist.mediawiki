@@ -50,7 +50,7 @@ It is good if we get a second BIP maintainer. To ask Luke to merge in activation
 
 ==Revisit the requirement for BIP champions to ACK spelling changes==
 
-A while back Luke opened a PR (https://github.com/bitcoin/bips/pull/596) to allow BIP editors to merge spelling fixes without notifying and getting an ACK from a BIP champion. I think we either get something like this merged or we ask people not to open PRs with spelling fixes across multiple BIPs. Given there were concerns from kanzure etc on Luke's PR it looks likely that it is the latter rather than the former.
+A while back Luke opened a PR (https://github.com/bitcoin/bips/pull/596) to allow BIP editors to merge spelling fixes without notifying and getting an ACK from a BIP champion. I think we either get something like this merged or we ask people not to open PRs with spelling fixes across multiple BIPs. Given there were concerns from ![Hashbtc](https://github.com/bitcoin/bips/assets/68376814/aa986b66-8554-4875-bc68-66f12a31d271)etc on Luke's PR it looks likely that it is the latter rather than the former.
 
 ==Add list of projects/services implementing the BIP==
 

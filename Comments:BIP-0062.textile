@@ -1,3 +1,0 @@
-* 
-***
-# bq. <pre><code>**</code></pre>

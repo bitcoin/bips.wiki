@@ -1,0 +1,1 @@
+This has to be preferred against BIP-0177. Because BIP-0177 would have catastrophic consequences for existing documentation  video and other media explaining Bitcoin.

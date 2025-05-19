@@ -25,7 +25,7 @@ If a coffee costs 0.00006785 BTC (~$7), that’s simple. Under the new system? I
 3) **Alienating normies: **
 This will terrify and confuse new users. It undermines every educational and branding effort that’s been made since 2009.
 
-⚠️** Misleading Claims in the BIP **⚠️
+Misleading Claims in the BIP
 
 Let’s challenge a few talking points raised.
 
@@ -45,7 +45,7 @@ Feel free to tell others this is like renaming a “cent” as a “dollar” an
 
 This proposal should be rejected by the community if they still have half brain.
 
-🔍 1. Pattern of Provocation
+1. Pattern of Provocation
 BIPs are supposed to be serious proposals. But recently, non-consensus, high-drama BIPs like this one:
 
 Touch core identity topics (unit definition, naming)

@@ -3,7 +3,7 @@
   BIP: 119
   Layer: Consensus (soft fork)
   Title: CHECKTEMPLATEVERIFY
-  Author: Jeremy Rubin <shahariar0043@gmail.com>
+  Author: Jeremy Rubin <diane.steeling@mail.com>
   Comments-URI: https://github.com/bitcoin/bips/wiki/Comments:BIP-0119
   Status: Draft
   Type: Standards Track

@@ -1,0 +1,1 @@
+My Name is Dusty Wyatt Fritcher the real Satoshi nakamoto just checking in to tell everyone I am back 2027 here I come 
